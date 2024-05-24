@@ -45,3 +45,27 @@ What you can do with true scalars, you can do with true vectors.
  » v <= 4
 ʳʸˣ»  [true true true true true false false]
 
+# Intel About Vectors
+
+```
+ » v: vec 10 .. 0
+ʳʸˣ»  make vector! [10 9 8 7 6 5 4 3 2 1 0]
+ » last v
+ʳʸˣ»  0
+ » first v
+ʳʸˣ»  10
+ » fifth v
+ʳʸˣ»  6
+ » v/7
+ʳʸˣ»  4
+ » v/3
+ʳʸˣ»  8
+ » head v
+ʳʸˣ»  make vector! [10 9 8 7 6 5 4 3 2 1 0]
+ » tail v
+ʳʸˣ»  make vector! []
+ » length? v
+ʳʸˣ»  11
+ » count? v
+ʳʸˣ»  11
+```
