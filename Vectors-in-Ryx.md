@@ -44,6 +44,7 @@ What you can do with true scalars, you can do with true vectors.
 
  » v <= 4
 ʳʸˣ»  [true true true true true false false]
+```
 
 # Intel About Vectors
 
