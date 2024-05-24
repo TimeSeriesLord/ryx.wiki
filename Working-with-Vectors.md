@@ -1,5 +1,3 @@
-# Working with Vectors
-
 Vectorized operations (aka Vectorization) applies mathematical operators to vectors. Thus, what you can do with true scalars, you can do with true vectors. The RLI will apply an operation to each element of a vector. 
 
 
